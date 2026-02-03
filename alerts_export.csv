@@ -1,0 +1,99 @@
+event_id,timestamp,src_ip,user,event_type,risk_level,final_score,behaviors,requires_action
+EVT-1093,2026-02-03T02:30:00.056089,172.16.99.88,admin,file_access,LOW,15.0,suspicious_source,False
+EVT-1094,2026-02-03T02:35:00.056089,172.16.99.88,admin,file_access,LOW,15.0,suspicious_source,False
+EVT-1095,2026-02-03T02:40:00.056089,172.16.99.88,admin,file_access,LOW,15.0,suspicious_source,False
+EVT-1096,2026-02-03T02:45:00.056089,172.16.99.88,admin,file_access,LOW,15.0,suspicious_source,False
+EVT-1097,2026-02-03T02:50:00.056089,172.16.99.88,admin,file_access,LOW,15.0,suspicious_source,False
+EVT-1030,2026-02-03T17:07:04.056089,192.168.100.45,developer1,failed_login,LOW,20.0,suspicious_source,False
+EVT-1031,2026-02-03T17:07:12.056089,192.168.100.45,developer1,failed_login,LOW,20.0,suspicious_source,False
+EVT-1032,2026-02-03T17:07:20.056089,192.168.100.45,developer1,failed_login,LOW,20.0,suspicious_source,False
+EVT-1033,2026-02-03T17:07:28.056089,192.168.100.45,developer1,failed_login,LOW,20.0,suspicious_source,False
+EVT-1034,2026-02-03T17:07:36.056089,192.168.100.45,developer1,failed_login,LOW,40.0,brute_force; suspicious_source,False
+EVT-1035,2026-02-03T17:07:44.056089,192.168.100.45,developer1,failed_login,LOW,40.0,brute_force; suspicious_source,False
+EVT-1036,2026-02-03T17:07:52.056089,192.168.100.45,developer1,failed_login,LOW,40.0,brute_force; suspicious_source,False
+EVT-1037,2026-02-03T17:08:00.056089,192.168.100.45,developer1,failed_login,LOW,40.0,brute_force; suspicious_source,False
+EVT-1038,2026-02-03T17:08:08.056089,192.168.100.45,developer1,failed_login,LOW,40.0,brute_force; suspicious_source,False
+EVT-1039,2026-02-03T17:08:16.056089,192.168.100.45,developer1,failed_login,LOW,40.0,brute_force; suspicious_source,False
+EVT-1040,2026-02-03T17:08:24.056089,192.168.100.45,developer1,failed_login,LOW,45.0,brute_force; suspicious_source,False
+EVT-1041,2026-02-03T17:08:32.056089,192.168.100.45,developer1,failed_login,LOW,50.0,brute_force; suspicious_source,False
+EVT-1042,2026-02-03T17:08:44.056089,192.168.100.45,developer1,successful_login,LOW,0.0,suspicious_source,False
+EVT-1058,2026-02-03T17:37:04.056089,172.16.99.88,developer1,sudo_command,LOW,40.0,suspicious_source,False
+EVT-1059,2026-02-03T17:37:19.056089,172.16.99.88,developer1,sudo_command,LOW,40.0,suspicious_source,False
+EVT-1060,2026-02-03T17:37:34.056089,172.16.99.88,developer1,sudo_command,MEDIUM,100.0,privilege_escalation; suspicious_source,False
+EVT-1061,2026-02-03T17:37:49.056089,172.16.99.88,developer1,sudo_command,MEDIUM,100.0,privilege_escalation; suspicious_source,False
+EVT-1062,2026-02-03T17:38:04.056089,172.16.99.88,developer1,sudo_command,MEDIUM,100.0,privilege_escalation; suspicious_source,False
+EVT-1063,2026-02-03T17:38:19.056089,172.16.99.88,developer1,sudo_command,MEDIUM,100.0,privilege_escalation; suspicious_source,False
+EVT-1002,2026-02-03T17:42:33.056089,192.168.1.20,jsmith,successful_login,LOW,0.0,,False
+EVT-1050,2026-02-03T17:43:32.056089,192.168.1.10,mdavis,file_access,LOW,0.0,,False
+EVT-1052,2026-02-03T17:44:32.056089,192.168.1.20,rwilliams,successful_login,LOW,0.0,,False
+EVT-1019,2026-02-03T17:51:29.056089,10.0.0.12,monitoring_svc,successful_login,LOW,0.0,suspicious_source,False
+EVT-1047,2026-02-03T17:53:33.056089,192.168.1.15,rwilliams,successful_login,LOW,0.0,,False
+EVT-1055,2026-02-03T17:54:48.056089,192.168.1.20,backup_svc,network_connection,LOW,0.0,,False
+EVT-1048,2026-02-03T17:55:00.056089,10.0.0.12,backup_svc,successful_login,LOW,0.0,suspicious_source,False
+EVT-1005,2026-02-03T17:56:06.056089,10.0.0.12,jsmith,network_connection,LOW,0.0,suspicious_source,False
+EVT-1014,2026-02-03T18:00:43.056089,10.0.0.5,developer1,network_connection,LOW,0.0,suspicious_source,False
+EVT-1013,2026-02-03T18:02:23.056089,192.168.1.20,rwilliams,successful_login,LOW,0.0,,False
+EVT-1008,2026-02-03T18:05:58.056089,10.0.0.25,developer1,file_access,LOW,0.0,suspicious_source,False
+EVT-1064,2026-02-03T18:07:04.056089,203.0.113.42,admin,ssh_connection,LOW,0.0,,False
+EVT-1051,2026-02-03T18:07:27.056089,192.168.1.15,monitoring_svc,network_connection,LOW,0.0,,False
+EVT-1009,2026-02-03T18:09:25.056089,192.168.1.15,rwilliams,successful_login,LOW,0.0,,False
+EVT-1006,2026-02-03T18:09:45.056089,192.168.1.10,jsmith,network_connection,LOW,0.0,,False
+EVT-1065,2026-02-03T18:10:04.056089,203.0.113.42,admin,ssh_connection,LOW,0.0,,False
+EVT-1024,2026-02-03T18:11:14.056089,192.168.1.10,rwilliams,successful_login,LOW,0.0,,False
+EVT-1066,2026-02-03T18:13:04.056089,203.0.113.42,admin,ssh_connection,LOW,0.0,,False
+EVT-1003,2026-02-03T18:13:33.056089,192.168.1.10,backup_svc,successful_login,LOW,0.0,,False
+EVT-1067,2026-02-03T18:16:04.056089,203.0.113.42,admin,ssh_connection,LOW,0.0,,False
+EVT-1010,2026-02-03T18:18:46.056089,192.168.1.20,backup_svc,network_connection,LOW,0.0,,False
+EVT-1004,2026-02-03T18:20:16.056089,10.0.0.5,backup_svc,network_connection,LOW,0.0,suspicious_source,False
+EVT-1028,2026-02-03T18:21:17.056089,192.168.1.20,jsmith,successful_login,LOW,0.0,,False
+EVT-1020,2026-02-03T18:21:49.056089,192.168.1.20,mdavis,successful_login,LOW,0.0,,False
+EVT-1007,2026-02-03T18:26:35.056089,10.0.0.25,mdavis,network_connection,LOW,0.0,suspicious_source,False
+EVT-1011,2026-02-03T18:36:53.056089,10.0.0.5,rwilliams,network_connection,LOW,0.0,suspicious_source,False
+EVT-1068,2026-02-03T18:37:04.056089,172.16.99.88,unknown,port_scan_detected,LOW,0.0,reconnaissance; suspicious_source,False
+EVT-1069,2026-02-03T18:37:06.056089,172.16.99.88,unknown,port_scan_detected,LOW,0.0,reconnaissance; suspicious_source,False
+EVT-1070,2026-02-03T18:37:08.056089,172.16.99.88,unknown,port_scan_detected,LOW,0.0,reconnaissance; suspicious_source,False
+EVT-1071,2026-02-03T18:37:10.056089,172.16.99.88,unknown,port_scan_detected,LOW,0.0,reconnaissance; suspicious_source,False
+EVT-1072,2026-02-03T18:37:12.056089,172.16.99.88,unknown,port_scan_detected,LOW,0.0,reconnaissance; suspicious_source,False
+EVT-1073,2026-02-03T18:37:14.056089,172.16.99.88,unknown,port_scan_detected,LOW,0.0,reconnaissance; suspicious_source,False
+EVT-1074,2026-02-03T18:37:16.056089,172.16.99.88,unknown,port_scan_detected,LOW,0.0,reconnaissance; suspicious_source,False
+EVT-1075,2026-02-03T18:37:18.056089,172.16.99.88,unknown,port_scan_detected,LOW,0.0,reconnaissance; suspicious_source,False
+EVT-1076,2026-02-03T18:37:20.056089,172.16.99.88,unknown,port_scan_detected,LOW,0.0,reconnaissance; suspicious_source,False
+EVT-1077,2026-02-03T18:37:22.056089,172.16.99.88,unknown,port_scan_detected,LOW,0.0,reconnaissance; suspicious_source,False
+EVT-1078,2026-02-03T18:37:24.056089,172.16.99.88,unknown,port_scan_detected,LOW,5.0,reconnaissance; suspicious_source,False
+EVT-1079,2026-02-03T18:37:26.056089,172.16.99.88,unknown,port_scan_detected,LOW,10.0,reconnaissance; suspicious_source,False
+EVT-1080,2026-02-03T18:37:28.056089,172.16.99.88,unknown,port_scan_detected,LOW,15.0,reconnaissance; suspicious_source,False
+EVT-1081,2026-02-03T18:37:30.056089,172.16.99.88,unknown,port_scan_detected,LOW,20.0,reconnaissance; suspicious_source,False
+EVT-1082,2026-02-03T18:37:32.056089,172.16.99.88,unknown,port_scan_detected,LOW,25.0,reconnaissance; suspicious_source,False
+EVT-1083,2026-02-03T18:37:34.056089,172.16.99.88,unknown,port_scan_detected,LOW,30.0,reconnaissance; suspicious_source,False
+EVT-1084,2026-02-03T18:37:36.056089,172.16.99.88,unknown,port_scan_detected,LOW,35.0,reconnaissance; suspicious_source,False
+EVT-1085,2026-02-03T18:37:38.056089,172.16.99.88,unknown,port_scan_detected,LOW,40.0,reconnaissance; suspicious_source,False
+EVT-1086,2026-02-03T18:37:40.056089,172.16.99.88,unknown,port_scan_detected,LOW,45.0,reconnaissance; suspicious_source,False
+EVT-1087,2026-02-03T18:37:42.056089,172.16.99.88,unknown,port_scan_detected,LOW,50.0,reconnaissance; suspicious_source,False
+EVT-1088,2026-02-03T18:37:44.056089,172.16.99.88,unknown,port_scan_detected,LOW,55.0,reconnaissance; suspicious_source,False
+EVT-1089,2026-02-03T18:37:46.056089,172.16.99.88,unknown,port_scan_detected,LOW,60.0,reconnaissance; suspicious_source,False
+EVT-1090,2026-02-03T18:37:48.056089,172.16.99.88,unknown,port_scan_detected,LOW,65.0,reconnaissance; suspicious_source,False
+EVT-1091,2026-02-03T18:37:50.056089,172.16.99.88,unknown,port_scan_detected,LOW,70.0,reconnaissance; suspicious_source,False
+EVT-1092,2026-02-03T18:37:52.056089,172.16.99.88,unknown,port_scan_detected,MEDIUM,75.0,reconnaissance; suspicious_source,False
+EVT-1029,2026-02-03T18:41:48.056089,192.168.1.10,developer1,successful_login,LOW,0.0,,False
+EVT-1001,2026-02-03T18:46:42.056089,10.0.0.25,jsmith,network_connection,LOW,0.0,suspicious_source,False
+EVT-1045,2026-02-03T18:48:10.056089,10.0.0.25,developer1,successful_login,LOW,0.0,suspicious_source,False
+EVT-1012,2026-02-03T18:48:50.056089,10.0.0.12,monitoring_svc,network_connection,LOW,0.0,suspicious_source,False
+EVT-1054,2026-02-03T18:52:47.056089,10.0.0.5,backup_svc,file_access,LOW,0.0,suspicious_source,False
+EVT-1056,2026-02-03T18:54:21.056089,10.0.0.12,mdavis,successful_login,LOW,0.0,suspicious_source,False
+EVT-1015,2026-02-03T18:59:54.056089,192.168.1.10,jsmith,file_access,LOW,0.0,,False
+EVT-1053,2026-02-03T19:04:29.056089,192.168.1.10,developer1,successful_login,LOW,0.0,,False
+EVT-1018,2026-02-03T19:05:45.056089,192.168.1.10,monitoring_svc,successful_login,LOW,0.0,,False
+EVT-1022,2026-02-03T19:09:48.056089,192.168.1.10,developer1,successful_login,LOW,0.0,,False
+EVT-1025,2026-02-03T19:10:27.056089,10.0.0.12,backup_svc,file_access,LOW,0.0,suspicious_source,False
+EVT-1000,2026-02-03T19:10:37.056089,192.168.1.10,monitoring_svc,network_connection,LOW,0.0,,False
+EVT-1016,2026-02-03T19:16:49.056089,192.168.1.20,developer1,network_connection,LOW,0.0,,False
+EVT-1023,2026-02-03T19:17:07.056089,192.168.1.20,developer1,file_access,LOW,0.0,,False
+EVT-1057,2026-02-03T19:17:26.056089,192.168.1.20,monitoring_svc,network_connection,LOW,0.0,,False
+EVT-1043,2026-02-03T19:21:12.056089,192.168.1.15,mdavis,network_connection,LOW,0.0,,False
+EVT-1044,2026-02-03T19:23:03.056089,192.168.1.20,mdavis,file_access,LOW,0.0,,False
+EVT-1017,2026-02-03T19:27:40.056089,10.0.0.5,jsmith,successful_login,LOW,0.0,suspicious_source,False
+EVT-1027,2026-02-03T19:29:18.056089,192.168.1.10,jsmith,successful_login,LOW,0.0,,False
+EVT-1026,2026-02-03T19:30:21.056089,10.0.0.25,monitoring_svc,network_connection,LOW,0.0,suspicious_source,False
+EVT-1021,2026-02-03T19:32:44.056089,192.168.1.15,monitoring_svc,successful_login,LOW,0.0,,False
+EVT-1046,2026-02-03T19:33:37.056089,192.168.1.10,rwilliams,file_access,LOW,0.0,,False
+EVT-1049,2026-02-03T19:34:51.056089,192.168.1.15,developer1,file_access,LOW,0.0,,False

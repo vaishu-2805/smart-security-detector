@@ -1,0 +1,36 @@
+
+╔══════════════════════════════════════════════════════════════════
+║              SMART SECURITY DETECTOR - SOC DASHBOARD
+║                  Generated: 2026-02-03 19:37:04
+╠══════════════════════════════════════════════════════════════════
+║
+║ ALERT SUMMARY
+║ ─────────────────────────────────────────────────────────────────
+║   Total Events Analyzed: 98
+║   Actionable Alerts: 71
+║   False Positives Filtered: 27
+║   Escalated to Tier 2: 0
+║
+║ RISK DISTRIBUTION
+║ ─────────────────────────────────────────────────────────────────
+║   🔴 CRITICAL:   0 alerts
+║   🟠 HIGH:       0 alerts
+║   🟡 MEDIUM:     5 alerts
+║   🟢 LOW:       93 alerts
+║
+║ TOP THREAT SOURCES (by IP)
+║ ─────────────────────────────────────────────────────────────────
+║   └─ No significant threats detected
+║
+║ ATTACK PATTERNS DETECTED
+║ ─────────────────────────────────────────────────────────────────
+║   ⚠ SUSPICIOUS SOURCE              (65x)
+║   ⚠ RECONNAISSANCE                 (25x)
+║   ⚠ BRUTE FORCE                    (8x)
+║   ⚠ PRIVILEGE ESCALATION           (4x)
+║
+║ IMMEDIATE ACTION REQUIRED
+║ ─────────────────────────────────────────────────────────────────
+║   ✓ No critical alerts requiring immediate action
+║
+╚══════════════════════════════════════════════════════════════════

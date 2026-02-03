@@ -1,0 +1,105 @@
+# .gitignore for Smart Security Detector
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+# Optional lock files (keep if you track them intentionally)
+# package-lock.json
+# yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+wheelhouse/
+*.whl
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+.Python
+
+# pyenv
+.python-version
+
+# pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Databases
+*.sqlite3
+*.db
+
+# Environment / secrets
+.env
+.env.*
+secrets.json
+credentials.json
+.cred.*
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# JetBrains caches
+out/
+
+# System files
+Thumbs.db
+Desktop.ini
+
+# Build artifacts and compiled files
+*.class
+*.jar
+*.war
+
+# Misc
+*.bak
+*.swp
+*.tmp
+*.temp
+
+# Ignore local config files
+local_settings.py
+
+# Keep this file in repository
+!/.gitignore
