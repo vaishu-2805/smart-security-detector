@@ -291,21 +291,6 @@ This project is created for educational and portfolio purposes.
 
 ---
 
-## 👤 Author
 
-**SOC Analyst Portfolio Project**  
-*Demonstrating threat detection, risk analysis, and incident response capabilities*
 
-For questions or discussions about this project in interviews, be prepared to discuss:
-- Why you chose specific thresholds
-- How you would tune false positive rates
-- How this scales to enterprise environments
-- Integration points with existing SOC tools
 
----
-
-## 🔗 Additional Resources
-
-- `METHODOLOGY.md` - Deep dive into detection algorithms
-- `INTERVIEW_GUIDE.md` - Common questions and talking points
-- `generated_logs.json` - Sample data for analysis
